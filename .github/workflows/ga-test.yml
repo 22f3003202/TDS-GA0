@@ -1,0 +1,7 @@
+name: GitHub Actions Demo
+run-name: ${{ github.actor }} is testing out GitHub Actions 🚀
+jobs:
+  test:
+    steps:
+      - name: 22f3003202@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
